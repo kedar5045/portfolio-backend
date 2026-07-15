@@ -2,7 +2,7 @@ import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
 import connectDB from "./config/db.js";
-import contactRoutes from "./routes/contactRoutes.js";
+import contactRoutes from "./Routes/contactRoutes.js";
 
 dotenv.config();
 console.log("EMAIL_USER =", process.env.EMAIL_USER);
